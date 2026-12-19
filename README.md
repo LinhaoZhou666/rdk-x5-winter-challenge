@@ -4,7 +4,8 @@
 
 XiaoChu is an AI-powered cooking assistant based on the RDK X5, featuring bilingual voice interaction, 30 built-in Chinese recipes, AI recipe consultation, and BPU-accelerated seasoning recognition.
 
-## Stage 3 — Final Project## Demo Videos
+## Stage 3 — Final Project
+## Demo Videos
 
 - [English Demonstration](https://youtu.be/VlFtFobOesE)
 - [Chinese Demonstration](https://youtu.be/h8rdGSQt-X4)
