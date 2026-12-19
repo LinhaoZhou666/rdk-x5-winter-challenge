@@ -1,0 +1,21 @@
+XiaoChu — Bilingual Chinese Cooking Assistant
+Copyright 2026 Linhao Zhou (original project contributions)
+
+Original project code is provided under the Apache License, Version 2.0.
+The OCR implementation in src/condiment_reader/ocr_engine.py adapts code from
+D-Robotics/rdk_model_zoo, RDK X5 PaddleOCR sample, and retains its upstream
+attribution (Copyright (c) 2026 D-Robotics Corporation, Apache-2.0).
+Upstream: https://github.com/D-Robotics/rdk_model_zoo
+
+Third-party components referenced by this project include ROS 2/TROS, HBM
+Runtime, PaddleOCR, sherpa-onnx, Silero VAD, SenseVoice, Matcha/Vocos, OpenCV,
+NumPy, PyYAML and pyclipper, and the optional DeepSeek API. They retain their
+own applicable terms. No third-party model weights, vendor runtime binaries
+or libraries are distributed in this package.
+
+Model resources and configured paths are listed in docs/quick_start.md.
+The upstream Chinese Matcha model documentation identifies its training
+dataset as non-commercial-use-only; review the model and dataset terms before
+reuse or redistribution. The optional Chinese OCR binary and dictionary have
+not been rights-verified and are not distributed. Preserve all applicable
+upstream license and attribution notices.

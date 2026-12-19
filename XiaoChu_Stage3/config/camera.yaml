@@ -1,0 +1,24 @@
+# ============================================================
+# camera.yaml — 相机图像获取配置
+# 项目：Chinese-Cooking-Assistant / scale_reader
+# 说明：未确认左右眼之前，两幅画面统一用 top / bottom 命名
+# ============================================================
+
+camera:
+  # 订阅的 ROS 2 话题（mipi_cam 双目合成原始图像）
+  topic: /image_combine_raw
+
+  # 单只眼睛（单目）的分辨率。
+  # mipi_cam 以 dual_combine=1 输出时，合成图为：
+  #   合成宽 = eye_width，合成高 = eye_height * 2（上下拼接）
+  # 注意：该值仅用于"期望值校验"，程序以消息里的实际分辨率为准。
+  eye_width: 1280
+  eye_height: 1088
+
+  # 选择处理哪一幅画面：top（上半幅）或 bottom（下半幅）
+  # 待用手遮挡法确认左右眼后，再改名为 left / right
+  channel: top
+
+  # 该画面的旋转角度（逆时针，单位：度）。
+  # 支持 0 / 90 / 180 / 270；90 = 逆时针旋转 90 度
+  rotation: 90

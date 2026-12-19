@@ -1,0 +1,116 @@
+{
+  "title": "Cashew chicken",
+  "aliases": [
+    "腰果炒鸡丁"
+  ],
+  "terms": {
+    "鸡胸肉": "chicken breast",
+    "腰果": "roasted cashews",
+    "青椒": "green pepper",
+    "料酒": "cooking wine",
+    "淀粉": "starch",
+    "生抽": "light soy sauce",
+    "食用油": "cooking oil",
+    "姜": "ginger",
+    "盐": "salt"
+  },
+  "formula": {
+    "dish_name": "腰果鸡丁",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "鸡胸肉",
+        "amount": 300.0,
+        "unit": "g"
+      },
+      {
+        "name": "腰果",
+        "amount": 60.0,
+        "unit": "g"
+      },
+      {
+        "name": "青椒",
+        "amount": 100.0,
+        "unit": "g"
+      }
+    ],
+    "marinade": [
+      {
+        "name": "料酒",
+        "amount": 10.0,
+        "unit": "ml"
+      },
+      {
+        "name": "淀粉",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "生抽",
+        "amount": 8.0,
+        "unit": "ml"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 30.0
+      },
+      {
+        "name": "姜",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 1.5
+      }
+    ],
+    "base_main_weight_g": 300.0
+  },
+  "prep": [
+    {
+      "zh": "鸡肉切丁拌入腌料。",
+      "en": "Dice the chicken and mix with the marinade.",
+      "actions": [
+        "切",
+        "腌",
+        "拌"
+      ],
+      "amounts": "marinade"
+    },
+    {
+      "zh": "用干净刀板把青椒切丁，姜切片。",
+      "en": "Use a clean board and knife to dice the pepper and slice ginger.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油爆香姜片，加入鸡丁炒至熟透。",
+      "en": "Fry ginger in oil and stir fry the chicken until fully cooked.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "下青椒炒熟，加盐，最后拌入熟腰果。",
+      "en": "Stir fry the pepper until cooked, season with salt and fold in roasted cashews.",
+      "actions": [
+        "炒",
+        "拌"
+      ]
+    }
+  ],
+  "tips": []
+}

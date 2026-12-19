@@ -1,0 +1,34 @@
+# credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*.yaml
+*secret*.json
+# logs, personal data and board runtime
+logs/
+runtime/
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.jsonl
+# caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv*/
+*.bak
+*.backup
+backup*/
+# model binaries: reference downloadable model sources separately
+*.onnx
+*.hbm
+*.bin
+*.pt
+*.pth
+# local media
+*.mp4
+*.m4a
+*.wav

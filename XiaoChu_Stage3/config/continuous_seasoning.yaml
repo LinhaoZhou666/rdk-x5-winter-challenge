@@ -1,0 +1,122 @@
+# ============================================================
+# continuous_seasoning.yaml — 连续调料识别 + 自动语音播报
+# 复用现有摄像头 / PP-OCRv3 BPU 推理 / CondimentMatcher / 本地 TTS
+# 不调用 DeepSeek，不产生额外 API 费用
+# ============================================================
+
+language: en                 # 独立脚本默认英文；zh 为中文模式
+
+# 稳定性：最近 window_size 次有效推理中，同一调料 >= min_votes 次才确认
+window_size: 5
+min_votes: 3
+
+clear_after_s: 2.0           # 连续 2s 无有效调料 -> 清除状态，允许同一瓶再次播报
+pending_ttl_s: 6.0           # 待播报结果超过 6s 未播 -> 丢弃（防止语音任务积压）
+confirm_hold: 2             # 连续 2 次确认同一结果才排队播报（防 OCR 抖动）
+max_frame_age_s: 1.0         # 超过 1s 的旧帧直接丢弃（不处理积压画面）
+
+greeting: true               # 独立脚本启动时播报问候语（语音助手模式使用下方 voice_mode）
+display_interval_s: 0.5      # 终端仪表盘刷新间隔
+log_interval_s: 1.0          # dashboard.log 快照写入间隔
+log_dir: logs/continuous_seasoning
+
+metrics:
+  interval_s: 1.0            # CPU / 温度采样间隔
+  bpu_interval_s: 5.0        # BPU 占用率采样间隔（hrut_somstatus）
+
+# 复用现有配置
+assist_config: config/condiment_assist.yaml   # ROI / min_text_conf / 相机参数
+ocr_config: config/condiment_ocr.yaml         # PP-OCRv3 det+rec 模型路径
+
+# ============================================================
+# 语音助手集成模式（voice_assistant.py）
+# 关键词全部为本地规则匹配，不调用大模型。
+# ============================================================
+voice_mode:
+  enabled: true
+  socket: runtime/vision.sock
+  attempt_s: 3.0
+  adjust_s: 2.0
+  stats_interval_s: 1.0
+  log_dir: logs/seasoning_mode
+
+  greeting:
+    zh: "好的！请把调料一瓶一瓶拿给我看，我会告诉你它们是什么，以及它们的用途。"
+    en: "Sure! Please show me the seasonings one by one. I'll tell you what they are and how to use them."
+
+  exit_reply:
+    zh: "好的，调料识别已结束。"
+    en: "You're welcome! Seasoning recognition has ended."
+
+  unavailable:
+    zh: "调料识别功能暂时不可用，我们先继续正常对话吧。"
+    en: "Seasoning recognition is not available right now. Let's go back to our conversation."
+
+  enter_intents:
+    zh:
+      - "帮我识别一下这些调料"
+      - "帮我识别一下这些调味料"
+      - "帮我识别这些调料"
+      - "帮我识别这些调味料"
+      - "帮我看看这些调料"
+      - "帮我看看这些调味料"
+      - "帮我认识一下这些调料"
+      - "帮我认识一下这些调味料"
+      - "帮我认一下这些调料"
+      - "帮我认一下这些调味料"
+      - "开始识别调料"
+      - "开始识别调味料"
+      - "开启调料识别"
+      - "开启调味料识别"
+      - "进入调料识别模式"
+      - "进入连续识别模式"
+      - "开始连续识别"
+      - "开始连续调料识别"
+      - "我想认识一下这些调料"
+      - "我想认识一下这些调味料"
+      - "我想认识这些调料"
+      - "我想认识这些调味料"
+      - "识别一下这些调料"
+      - "识别一下这些调味料"
+    en:
+      - "Can you help me identify these seasonings?"
+      - "Help me identify these seasonings."
+      - "Can you tell me what these seasonings are?"
+      - "Let's identify some seasonings."
+      - "Start seasoning recognition."
+      - "Start identifying seasonings."
+      - "Enter seasoning recognition mode."
+      - "I want to learn about these seasonings."
+      - "Can you help me identify these condiments?"
+      - "Help me identify these condiments."
+      - "Can you help me identify these sauces?"
+      - "Help me identify these sauces."
+      - "Identify these seasonings."
+
+  exit_intents:
+    zh:
+      - "识别结束"
+      - "结束识别"
+      - "停止识别"
+      - "退出识别"
+      - "退出识别模式"
+      - "不用识别了"
+      - "好了谢谢"
+      - "好了就这些"
+      - "就这些了"
+      - "可以了谢谢"
+      - "返回对话模式"
+    en:
+      - "That's all."
+      - "That's all, thank you."
+      - "That's it."
+      - "That's enough."
+      - "Thank you, that's all."
+      - "Stop recognition."
+      - "Stop identifying."
+      - "Stop scanning."
+      - "Exit recognition mode."
+      - "Exit seasoning recognition."
+      - "Go back to normal mode."
+      - "I'm done."
+      - "We're done."

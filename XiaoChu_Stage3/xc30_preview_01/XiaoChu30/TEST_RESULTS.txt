@@ -1,0 +1,8 @@
+3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+Local offline replay only. No hardware, language model or real cooking.
+PASS bilingual full journeys: 60
+PASS: optional omission, order, questions, timer, language switch, memory
+PASS: shared ingredient totals and stage quantities
+PASS: temporary extra dish with changed group and step count; bad file rejected
+PASS: consultation consent, amount, follow-ups, cancellation, resume, missing key and failures (simulated)
+XC30 TEST PASS

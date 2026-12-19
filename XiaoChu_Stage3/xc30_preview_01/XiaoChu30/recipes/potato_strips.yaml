@@ -1,0 +1,97 @@
+{
+  "title": "Hot and sour potato strips",
+  "aliases": [
+    "炒土豆丝",
+    "hot and sour potatoes"
+  ],
+  "terms": {
+    "土豆": "potatoes",
+    "食用油": "cooking oil",
+    "香醋": "aromatic vinegar",
+    "盐": "salt",
+    "干辣椒": "dried chili",
+    "蒜": "garlic"
+  },
+  "formula": {
+    "dish_name": "酸辣土豆丝",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "土豆",
+        "amount": 300.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 18.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 27.0
+      },
+      {
+        "name": "香醋",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 3.0
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2.0,
+        "unit": "g",
+        "scaling": "fixed"
+      },
+      {
+        "name": "蒜",
+        "amount": 6.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 300.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "土豆切细丝，冲去表面淀粉，沥干。",
+      "en": "Shred the potatoes, rinse off the starch and drain.",
+      "targets": [
+        "土豆"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "蒜切片，干辣椒剪段。",
+      "en": "Slice the garlic and snip the chilies.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油小火炒香蒜和辣椒。",
+      "en": "Gently fry garlic and chilies in oil.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加土豆丝翻炒至熟，加盐、香醋翻匀。",
+      "en": "Stir fry the potatoes until cooked through. Toss with salt and vinegar.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

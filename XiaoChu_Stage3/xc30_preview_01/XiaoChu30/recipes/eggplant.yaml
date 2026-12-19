@@ -1,0 +1,105 @@
+{
+  "title": "Braised eggplant",
+  "aliases": [],
+  "terms": {
+    "茄子": "eggplant",
+    "生抽": "light soy sauce",
+    "老抽": "dark soy sauce",
+    "白糖": "sugar",
+    "淀粉": "starch",
+    "清水": "water",
+    "蒜": "garlic",
+    "食用油": "cooking oil"
+  },
+  "formula": {
+    "dish_name": "红烧茄子",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "茄子",
+        "amount": 350.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 10.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 30.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 45.0
+      }
+    ],
+    "sauce": [
+      {
+        "name": "生抽",
+        "amount": 16.0,
+        "unit": "ml"
+      },
+      {
+        "name": "老抽",
+        "amount": 4.0,
+        "unit": "ml"
+      },
+      {
+        "name": "白糖",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "淀粉",
+        "amount": 5.0,
+        "unit": "g"
+      },
+      {
+        "name": "清水",
+        "amount": 60.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 90.0
+      }
+    ],
+    "base_main_weight_g": 350.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "茄子切块，蒜切末。",
+      "en": "Cube the eggplant and mince garlic.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "调好碗汁。",
+      "en": "Mix the sauce.",
+      "amounts": "sauce",
+      "actions": [
+        "调",
+        "拌"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油把茄子煎软。",
+      "en": "Pan fry the eggplant in oil until soft.",
+      "actions": []
+    },
+    {
+      "zh": "加蒜末炒香，倒入调匀的汁烧至浓稠。",
+      "en": "Fry the garlic, add the stirred sauce and reduce until thick.",
+      "actions": [
+        "调",
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

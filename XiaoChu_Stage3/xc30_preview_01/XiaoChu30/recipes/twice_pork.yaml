@@ -1,0 +1,90 @@
+{
+  "title": "Twice cooked pork",
+  "aliases": [
+    "twice-cooked pork"
+  ],
+  "terms": {
+    "五花肉": "pork belly",
+    "蒜苗": "green garlic",
+    "豆瓣酱": "chili bean paste",
+    "姜": "ginger",
+    "料酒": "cooking wine",
+    "生抽": "light soy sauce"
+  },
+  "formula": {
+    "dish_name": "回锅肉",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "五花肉",
+        "amount": 300.0,
+        "unit": "g"
+      },
+      {
+        "name": "蒜苗",
+        "amount": 120.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "豆瓣酱",
+        "amount": 18.0,
+        "unit": "g"
+      },
+      {
+        "name": "姜",
+        "amount": 10.0,
+        "unit": "g"
+      },
+      {
+        "name": "料酒",
+        "amount": 15.0,
+        "unit": "ml"
+      },
+      {
+        "name": "生抽",
+        "amount": 5.0,
+        "unit": "ml"
+      }
+    ],
+    "base_main_weight_g": 300.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "蒜苗切段，姜切片。",
+      "en": "Chop the green garlic and slice ginger.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "五花肉加水、姜和料酒煮熟，捞出稍凉切薄片。",
+      "en": "Simmer the pork in water with ginger and wine until cooked. Cool slightly and slice thinly.",
+      "actions": [
+        "切",
+        "煮"
+      ]
+    },
+    {
+      "zh": "肉片回锅煸出油，加豆瓣酱炒香。",
+      "en": "Render the slices and fry the chili bean paste in the fat.",
+      "actions": [
+        "炒",
+        "煸"
+      ]
+    },
+    {
+      "zh": "加蒜苗、生抽炒至蒜苗断生。",
+      "en": "Stir in green garlic and light soy sauce until tender.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Stir fried cabbage",
+  "aliases": [
+    "hand torn cabbage"
+  ],
+  "terms": {
+    "包菜": "cabbage",
+    "蒜": "garlic",
+    "干辣椒": "dried chili",
+    "食用油": "cooking oil",
+    "生抽": "light soy sauce",
+    "香醋": "aromatic vinegar"
+  },
+  "formula": {
+    "dish_name": "手撕包菜",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "包菜",
+        "amount": 400.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 10.0,
+        "unit": "g"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3.0,
+        "unit": "g",
+        "scaling": "fixed"
+      },
+      {
+        "name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 30.0
+      },
+      {
+        "name": "生抽",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "香醋",
+        "amount": 8.0,
+        "unit": "ml"
+      }
+    ],
+    "base_main_weight_g": 400.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "包菜撕片洗净沥干，蒜切片。",
+      "en": "Tear, wash and drain cabbage and slice garlic.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "油中炒香蒜片和干辣椒。",
+      "en": "Fry garlic and dried chilies in oil.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加包菜炒至断生，加生抽，沿锅边淋醋翻匀。",
+      "en": "Stir fry cabbage until cooked, add soy sauce and finish with vinegar.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

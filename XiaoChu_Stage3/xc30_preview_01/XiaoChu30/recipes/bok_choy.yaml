@@ -1,0 +1,107 @@
+{
+  "title": "Bok choy with mushrooms",
+  "aliases": [
+    "香菇青菜",
+    "香菇油菜"
+  ],
+  "terms": {
+    "小白菜": "bok choy",
+    "香菇": "shiitake mushrooms",
+    "蒜": "garlic",
+    "食用油": "cooking oil",
+    "蚝油": "oyster sauce",
+    "清水": "water",
+    "淀粉": "starch"
+  },
+  "formula": {
+    "dish_name": "香菇小白菜",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "小白菜",
+        "amount": 350.0,
+        "unit": "g"
+      },
+      {
+        "name": "香菇",
+        "amount": 150.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 8.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 18.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 27.0
+      }
+    ],
+    "sauce": [
+      {
+        "name": "蚝油",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "清水",
+        "amount": 50.0,
+        "unit": "ml"
+      },
+      {
+        "name": "淀粉",
+        "amount": 3.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 350.0
+  },
+  "prep": [
+    {
+      "zh": "洗净青菜，菜梗和菜叶分开，香菇切片，蒜切末。",
+      "en": "Wash the greens, separate stems and leaves, slice mushrooms and mince garlic.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "调匀芡汁。",
+      "en": "Stir the sauce together.",
+      "actions": [
+        "调"
+      ],
+      "amounts": "sauce"
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油炒香蒜末，加入香菇炒软。",
+      "en": "Fry garlic in oil and soften the mushrooms.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "先下菜梗，再放叶子炒熟。",
+      "en": "Stir fry the stems first and then the leaves until cooked.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "搅匀芡汁倒入，煮到浓稠。",
+      "en": "Stir in the sauce and simmer until thick.",
+      "actions": [
+        "煮"
+      ]
+    }
+  ],
+  "tips": []
+}

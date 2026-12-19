@@ -1,0 +1,123 @@
+{
+  "title": "Moo shu pork",
+  "aliases": [
+    "木樨肉"
+  ],
+  "terms": {
+    "猪里脊": "pork",
+    "鸡蛋": "eggs",
+    "水发黑木耳": "wood ear mushrooms",
+    "胡萝卜": "carrots",
+    "淀粉": "starch",
+    "料酒": "cooking wine",
+    "生抽": "light soy sauce",
+    "食用油": "cooking oil",
+    "盐": "salt"
+  },
+  "formula": {
+    "dish_name": "木须肉",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "猪里脊",
+        "amount": 200.0,
+        "unit": "g"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 100.0,
+        "unit": "g"
+      },
+      {
+        "name": "水发黑木耳",
+        "amount": 60.0,
+        "unit": "g"
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "胡萝卜",
+        "amount": 50.0,
+        "unit": "g"
+      }
+    ],
+    "marinade": [
+      {
+        "name": "淀粉",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "料酒",
+        "amount": 8.0,
+        "unit": "ml"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "生抽",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "食用油",
+        "amount": 25.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 37.5
+      },
+      {
+        "name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 1.5
+      }
+    ],
+    "base_main_weight_g": 200.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "木耳洗净撕小块，切好选用的配菜，鸡蛋打散。",
+      "en": "Tear cleaned wood ears, slice chosen vegetables and beat the eggs.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "肉切片拌腌料。",
+      "en": "Slice pork and mix with the marinade.",
+      "amounts": "marinade",
+      "actions": [
+        "腌",
+        "拌"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油炒熟鸡蛋盛出。",
+      "en": "Scramble the eggs in oil until set and remove.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "炒肉片，放木耳、配菜炒熟。",
+      "en": "Stir fry pork with wood ears and vegetables until fully cooked.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "鸡蛋回锅，加生抽和盐炒匀。",
+      "en": "Return eggs and toss with soy sauce and salt.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

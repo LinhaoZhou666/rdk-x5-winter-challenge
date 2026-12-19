@@ -1,0 +1,102 @@
+{
+  "title": "Winter melon and shrimp soup",
+  "aliases": [
+    "虾仁冬瓜汤"
+  ],
+  "terms": {
+    "冬瓜": "winter melon",
+    "虾仁": "peeled shrimp",
+    "姜": "ginger",
+    "清水": "water",
+    "盐": "salt",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "冬瓜虾仁汤",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "冬瓜",
+        "amount": 400.0,
+        "unit": "g"
+      },
+      {
+        "name": "虾仁",
+        "amount": 150.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "姜",
+        "amount": 8.0,
+        "unit": "g"
+      },
+      {
+        "name": "清水",
+        "amount": 750.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 3.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 4.5
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "葱花",
+        "amount": 4.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 400.0
+  },
+  "prep": [
+    {
+      "zh": "冬瓜去皮去瓤切片。",
+      "en": "Peel, seed and slice the winter melon.",
+      "actions": [
+        "切"
+      ],
+      "targets": [
+        "冬瓜"
+      ]
+    },
+    {
+      "zh": "虾仁去虾线，姜切丝。",
+      "en": "Devein the shrimp and shred ginger.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "水烧开，加入姜和冬瓜，煮至冬瓜半透明。",
+      "en": "Boil water and simmer the ginger and melon until translucent.",
+      "actions": [
+        "煮"
+      ],
+      "minutes": 8
+    },
+    {
+      "zh": "加入虾仁煮到完全熟透，加盐。",
+      "en": "Simmer the shrimp until fully cooked, then add salt.",
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "撒葱花。",
+      "en": "Sprinkle scallions on top.",
+      "actions": [],
+      "requires": "葱花"
+    }
+  ],
+  "tips": []
+}

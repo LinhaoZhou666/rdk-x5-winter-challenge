@@ -1,0 +1,26 @@
+# ============================================================
+# condiment_ocr.yaml — 调料 OCR 独立配置（第一阶段）
+# 模型来源: D-Robotics/rdk_model_zoo rdk_x5 分支 samples/vision/paddleocr
+# 注意: 当前为官方 en_PP-OCRv3（英文字典），中文识别需另行量化中文版模型
+# ============================================================
+
+models:
+  det: models/paddleocr/en_PP-OCRv3_det_640x640_nv12.bin
+  rec: models/paddleocr/en_PP-OCRv3_rec_48x320_rgb.bin
+
+det:
+  input_size: [640, 640]     # W, H
+  threshold: 0.5             # DB 二值化阈值
+  ratio_prime: 2.7           # 轮廓外扩比例
+  min_area: 100              # 最小文字框面积
+
+rec:
+  input_size: [320, 48]      # W, H
+  output_size: [40, 97]      # T(时间步), C(字典类数, 含blank)
+
+camera:
+  topic: /image_combine_raw
+  channel: top               # 双目合成图上半幅
+  rotation: cw90             # 横装后原始画面需顺时针旋转90度
+
+output_dir: output/condiment

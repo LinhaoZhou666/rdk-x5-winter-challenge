@@ -1,0 +1,65 @@
+{
+  "title": "Pumpkin millet porridge",
+  "aliases": [
+    "小米南瓜粥"
+  ],
+  "terms": {
+    "小米": "millet",
+    "南瓜": "pumpkin",
+    "清水": "water"
+  },
+  "formula": {
+    "dish_name": "南瓜小米粥",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "小米",
+        "amount": 80.0,
+        "unit": "g"
+      },
+      {
+        "name": "南瓜",
+        "amount": 200.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "清水",
+        "amount": 900.0,
+        "unit": "ml"
+      }
+    ],
+    "base_main_weight_g": 80.0
+  },
+  "prep": [
+    {
+      "zh": "小米淘净，南瓜去皮去籽切小丁。",
+      "en": "Rinse millet and dice the peeled and seeded pumpkin.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "水开加小米，转小火煮，间歇搅动避免糊底。",
+      "en": "Add millet to boiling water, reduce the heat and stir occasionally.",
+      "actions": [
+        "煮"
+      ],
+      "minutes": 15
+    },
+    {
+      "zh": "放南瓜继续小火熬到米粒开花、南瓜软烂。",
+      "en": "Add pumpkin and simmer until soft and creamy.",
+      "actions": [
+        "熬"
+      ],
+      "minutes": 15
+    }
+  ],
+  "tips": []
+}

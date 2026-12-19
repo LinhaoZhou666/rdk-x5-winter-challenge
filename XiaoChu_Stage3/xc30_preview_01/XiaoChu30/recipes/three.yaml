@@ -1,0 +1,119 @@
+{
+  "title": "Di san xian",
+  "aliases": [
+    "three earth treasures"
+  ],
+  "terms": {
+    "茄子": "eggplant",
+    "土豆": "potatoes",
+    "青椒": "green pepper",
+    "生抽": "light soy sauce",
+    "白糖": "sugar",
+    "淀粉": "starch",
+    "清水": "water",
+    "蒜": "garlic",
+    "食用油": "cooking oil"
+  },
+  "formula": {
+    "dish_name": "地三鲜",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "茄子",
+        "amount": 250.0,
+        "unit": "g"
+      },
+      {
+        "name": "土豆",
+        "amount": 200.0,
+        "unit": "g"
+      },
+      {
+        "name": "青椒",
+        "amount": 100.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 10.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 40.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 60.0
+      }
+    ],
+    "sauce": [
+      {
+        "name": "生抽",
+        "amount": 18.0,
+        "unit": "ml"
+      },
+      {
+        "name": "白糖",
+        "amount": 4.0,
+        "unit": "g"
+      },
+      {
+        "name": "淀粉",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "清水",
+        "amount": 65.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 97.5
+      }
+    ],
+    "base_main_weight_g": 250.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "三种蔬菜切块，蒜切末。",
+      "en": "Cut the vegetables into chunks and mince the garlic.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "调好碗汁。",
+      "en": "Mix the sauce.",
+      "amounts": "sauce",
+      "actions": [
+        "调",
+        "拌"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油分别把土豆和茄子煎熟，盛出。",
+      "en": "Pan fry potatoes and eggplant separately in oil until cooked and remove.",
+      "actions": []
+    },
+    {
+      "zh": "炒香蒜末，加青椒翻炒，放回茄子和土豆。",
+      "en": "Fry garlic and pepper, then return the eggplant and potatoes.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "搅匀碗汁倒入，煮至芡汁包裹蔬菜。",
+      "en": "Stir in the sauce and simmer until it coats the vegetables.",
+      "actions": [
+        "煮"
+      ]
+    }
+  ],
+  "tips": []
+}

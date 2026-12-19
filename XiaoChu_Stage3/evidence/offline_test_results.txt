@@ -1,0 +1,43 @@
+Independent local rerun: 2026-12-18; CPython 3.12.16; no RDK hardware, network calls or API key used.
+$ env -u XC_VOICE_DIR python -B run.py test
+PASS bilingual full journeys: 60
+PASS: optional omission, order, questions, timer, language switch, memory
+PASS: shared ingredient totals and stage quantities
+PASS: temporary extra dish with changed group and step count; bad file rejected
+PASS: consultation consent, amount, follow-ups, cancellation, resume, missing key and failures (simulated)
+XC30 TEST PASS
+$ python -B checks.py
+test_advice (__main__.Checks.test_advice) ... ok
+test_conflict (__main__.Checks.test_conflict) ... ok
+test_dictionary (__main__.Checks.test_dictionary) ... ok
+test_label (__main__.Checks.test_label) ... ok
+test_unknown (__main__.Checks.test_unknown) ... ok
+test_voice (__main__.Checks.test_voice) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+$ python -B regression.py
+test_entire_vocabulary_conflicts (__main__.Regression.test_entire_vocabulary_conflicts) ... ok
+test_log_dark (__main__.Regression.test_log_dark) ... ok
+test_log_light (__main__.Regression.test_log_light) ... ok
+test_no_guessing (__main__.Regression.test_no_guessing) ... ok
+test_no_leakage (__main__.Regression.test_no_leakage) ... ok
+test_other_categories (__main__.Regression.test_other_categories) ... ok
+test_window (__main__.Regression.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.033s
+
+OK
+$ python -B clue_checks.py
+test_oil_replay (__main__.Clues.test_oil_replay) ... ok
+test_reject (__main__.Clues.test_reject) ... ok
+test_wine_replay (__main__.Clues.test_wine_replay) ... ok
+test_wine_reset (__main__.Clues.test_wine_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK

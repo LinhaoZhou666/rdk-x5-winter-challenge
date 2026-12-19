@@ -1,0 +1,37 @@
+# ============================================================
+# condiment_assist.yaml — 调料主动识别引导配置（第一阶段）
+# 复用现有摄像头 / BPU OCR / TTS / DeepSeek 对话，不改动语音架构
+# ============================================================
+
+language: zh          # zh | en（提示语与播报语言）
+
+# 中央偏下 ROI：保留瓶身标签区域，排除右侧固定背景干扰与顶部窗户
+roi:
+  x0: 0.06
+  x1: 0.64
+  y0: 0.42
+  y1: 0.97
+
+max_rounds: 3         # 最多三轮，成功即停
+adjust_wait_s: 3.0    # 每次提示播报后给用户的调整时间
+min_text_conf: 0.45   # 参与匹配的 OCR 文本最低置信度
+
+camera:
+  topic: /image_combine_raw
+  channel: top
+  rotation: cw90
+
+ocr_config: config/condiment_ocr.yaml
+llm_config: config/llm.yaml
+state_file: output/voice/voice_cooking_state.json
+log_dir: output/condiment/assist
+
+prompts:
+  zh:
+    round1: "小厨没太看清，可以把瓶子稍微转一转吗？"
+    round2: "可以把标签正对着我，再稍微靠近一点吗？"
+    round3: "这个标签有点难认，你直接告诉我是什么调料吧！"
+  en:
+    round1: "I couldn't see that clearly. Could you turn the bottle a little?"
+    round2: "Could you face the label toward me and come a bit closer?"
+    round3: "This label is hard to read. Could you just tell me what it is?"

@@ -1,0 +1,216 @@
+{
+  "title": "Shredded pork with green peppers",
+  "aliases": [
+    "青椒炒肉丝",
+    "green pepper pork",
+    "pork with green peppers",
+    "pork with green pepper"
+  ],
+  "terms": {
+    "猪里脊": "pork",
+    "青椒": "green pepper",
+    "姜": "ginger",
+    "蒜": "garlic",
+    "生抽": "light soy sauce",
+    "料酒": "cooking wine",
+    "淀粉": "starch",
+    "白糖": "sugar",
+    "水": "water",
+    "食用油": "cooking oil"
+  },
+  "formula": {
+    "dish_name": "青椒肉丝",
+    "recipe_version": "xc16",
+    "base_servings": 2,
+    "base_main_weight_g": 200,
+    "source": "builtin_reference",
+    "verified": false,
+    "scaling_rules": "以猪肉净重为准。总量是各阶段之和，不重复加入。",
+    "main": [
+      {
+        "name": "猪里脊",
+        "amount": 200,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "青椒",
+        "amount": 150,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "姜",
+        "amount": 3,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "蒜",
+        "amount": 5,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "marinade": [
+      {
+        "name": "生抽",
+        "amount": 6,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "料酒",
+        "amount": 8,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "淀粉",
+        "amount": 4,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "sauce": [
+      {
+        "name": "生抽",
+        "amount": 8,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "白糖",
+        "amount": 2,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "淀粉",
+        "amount": 3,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "水",
+        "amount": 24,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "optional_seasoning": []
+  },
+  "prep": [
+    {
+      "zh": "青椒去籽切丝，猪肉切细丝。",
+      "en": "Seed and slice the pepper and cut the pork into strips.",
+      "targets": [
+        "猪里脊",
+        "青椒"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "将腌料抓入肉丝。",
+      "en": "Mix the marinade into the pork.",
+      "amounts": "marinade",
+      "actions": [
+        "腌",
+        "拌"
+      ]
+    },
+    {
+      "zh": "调匀碗汁。",
+      "en": "Mix the sauce in a bowl.",
+      "amounts": "sauce",
+      "actions": [
+        "调",
+        "拌"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油滑炒肉丝，炒散。",
+      "en": "Heat the oil and separate the pork strips as you stir fry.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加青椒和备好的可选香料翻炒。",
+      "en": "Stir in the pepper and any prepared aromatics.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "搅匀碗汁倒入，炒到肉熟透、汁裹匀。",
+      "en": "Stir in the sauce and cook until the pork is fully cooked and coated.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

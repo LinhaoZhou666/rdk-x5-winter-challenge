@@ -1,0 +1,33 @@
+# llm.yaml — DeepSeek 大模型接入配置（第六阶段）
+# 密钥不写在这里：程序只在请求瞬间从环境变量 DEEPSEEK_API_KEY 读取。
+
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  endpoint: /chat/completions
+  model: deepseek-flash
+  # 思考模式：关闭（原样透传给 API）
+  thinking:
+    type: disabled
+  timeout_s: 20.0          # 单次请求超时（秒）
+  max_tokens: 200          # 语音播报很短，限制输出上限也降低费用
+  temperature: 0.7
+  max_retries: 1           # 仅网络/超时类错误自动重试一次
+  retry_backoff_s: 0.8
+
+conversation:
+  system_prompt_file: config/system_prompt.txt
+  history_turns: 10        # 保留最近 10 轮完整对话
+  max_history_chars: 4000  # 历史总字符上限，超出从最旧的一轮开始裁剪
+  # 出错时的本地兜底提示（口语化、不暴露内部细节）
+  fallbacks:
+    missing_key: "抱歉，我的大脑还没接好，请先检查一下钥匙配置。"
+    network: "网络好像不太通，你再说一遍好吗？"
+    timeout: "刚才想得有点久，你再说一遍好吗？"
+    auth: "我的大脑钥匙有点问题，需要你检查一下。"
+    payment: "我的额度用完了，需要你先充值。"
+    rate_limit: "问得有点快，等我一下再说。"
+    server: "大脑服务器开小差了，稍后再说。"
+    bad_response: "我没组织好这句话，你再说一遍。"
+    empty_reply: "我没想好怎么回答，你再说一次。"
+    empty_input: "抱歉，我没有听清，请再说一遍。"

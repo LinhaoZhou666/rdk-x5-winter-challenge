@@ -1,0 +1,102 @@
+{
+  "title": "Napa cabbage and tofu stew",
+  "aliases": [],
+  "terms": {
+    "白菜": "Chinese cabbage",
+    "豆腐": "tofu",
+    "葱花": "chopped scallions",
+    "姜": "ginger",
+    "食用油": "cooking oil",
+    "清水": "water",
+    "盐": "salt"
+  },
+  "formula": {
+    "dish_name": "白菜炖豆腐",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "白菜",
+        "amount": 400.0,
+        "unit": "g"
+      },
+      {
+        "name": "豆腐",
+        "amount": 250.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "姜",
+        "amount": 6.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 22.5
+      },
+      {
+        "name": "清水",
+        "amount": 350.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 525.0
+      },
+      {
+        "name": "盐",
+        "amount": 3.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 4.5
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "葱花",
+        "amount": 5.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 400.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "白菜帮和叶分开切，豆腐切块。",
+      "en": "Separate and chop cabbage stems and leaves. Cube tofu.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "油中爆香姜片，先炒白菜帮。",
+      "en": "Fry ginger in oil and soften the stems.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加水、豆腐煮开，小火炖至入味。",
+      "en": "Add water and tofu, boil and simmer to absorb the broth.",
+      "minutes": 8,
+      "actions": [
+        "炖",
+        "煮"
+      ]
+    },
+    {
+      "zh": "加入白菜叶煮软，加盐和选用的配料。",
+      "en": "Soften the leaves in the broth and add salt and any garnish.",
+      "actions": [
+        "煮"
+      ]
+    }
+  ],
+  "tips": []
+}

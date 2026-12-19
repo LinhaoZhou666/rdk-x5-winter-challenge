@@ -1,0 +1,85 @@
+{
+  "title": "Cola chicken wings",
+  "aliases": [],
+  "terms": {
+    "鸡翅": "chicken wings",
+    "可乐": "cola",
+    "姜": "ginger",
+    "生抽": "light soy sauce",
+    "老抽": "dark soy sauce",
+    "食用油": "cooking oil"
+  },
+  "formula": {
+    "dish_name": "可乐鸡翅",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "鸡翅",
+        "amount": 500.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "可乐",
+        "amount": 330.0,
+        "unit": "ml"
+      },
+      {
+        "name": "姜",
+        "amount": 10.0,
+        "unit": "g"
+      },
+      {
+        "name": "生抽",
+        "amount": 18.0,
+        "unit": "ml"
+      },
+      {
+        "name": "老抽",
+        "amount": 5.0,
+        "unit": "ml"
+      },
+      {
+        "name": "食用油",
+        "amount": 12.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 18.0
+      }
+    ],
+    "base_main_weight_g": 500.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "鸡翅擦干，姜切片。",
+      "en": "Pat the wings dry and slice ginger.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油将鸡翅两面煎黄，加姜。",
+      "en": "Brown both sides of the wings in oil and add ginger.",
+      "actions": []
+    },
+    {
+      "zh": "加入可乐和两种酱油，煮开转小火焖至鸡翅熟透。",
+      "en": "Add cola and both soy sauces, boil and simmer until fully cooked.",
+      "minutes": 20,
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "翻动收汁，注意别烧焦。",
+      "en": "Turn the wings while reducing the glaze to prevent scorching.",
+      "actions": []
+    }
+  ],
+  "tips": []
+}

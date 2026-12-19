@@ -1,0 +1,89 @@
+{
+  "title": "Seaweed egg drop soup",
+  "aliases": [
+    "紫菜鸡蛋汤"
+  ],
+  "terms": {
+    "鸡蛋": "eggs",
+    "紫菜": "dried seaweed",
+    "清水": "water",
+    "盐": "salt",
+    "香油": "sesame oil",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "紫菜蛋花汤",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "鸡蛋",
+        "amount": 100.0,
+        "unit": "g"
+      },
+      {
+        "name": "紫菜",
+        "amount": 6.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "清水",
+        "amount": 700.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 3.0
+      },
+      {
+        "name": "香油",
+        "amount": 2.0,
+        "unit": "ml"
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "葱花",
+        "amount": 5.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 100.0
+  },
+  "prep": [
+    {
+      "zh": "鸡蛋打散，紫菜撕小片。",
+      "en": "Beat the eggs and tear the seaweed into small pieces.",
+      "actions": []
+    }
+  ],
+  "cook": [
+    {
+      "zh": "烧开水，加入紫菜煮软，加盐。",
+      "en": "Boil water, soften the seaweed in it and add salt.",
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "缓缓淋入蛋液，等蛋花凝固煮熟，滴入香油。",
+      "en": "Pour in the eggs in a thin stream. Cook until fully set and finish with sesame oil.",
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "撒葱花。",
+      "en": "Add scallions.",
+      "actions": [],
+      "requires": "葱花"
+    }
+  ],
+  "tips": []
+}

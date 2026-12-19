@@ -1,0 +1,30 @@
+# voice_assistant.yaml — 第五阶段 VAD + ASR + TTS 半双工闭环配置
+
+assistant:
+  welcome_text: "你好，我是你的厨房助手，今天想吃什么？"
+  reply_template: "好的，我听到你说，{text}"
+  empty_reply: "抱歉，我没有听清，请再说一遍。"
+  empty_reply_en: "Sorry, I didn't catch that. Could you say it again?"
+  welcome_cache: output/voice/welcome.wav   # 固定欢迎语缓存（首次合成后复用）
+  turn_log: output/voice/turns.jsonl        # 每轮交互指标（JSONL）
+  guard_ms: 300            # 播放结束后继续丢弃的保護时间，之后清空 VAD 状态
+  reply_mode: llm          # llm = DeepSeek 多轮对话；echo = 模板复述（调试/离线测试）
+  llm_stream: true         # 第七阶段：true=流式分句合成（边生成边播）；false=整段合成（对照）
+  llm_config: config/llm.yaml   # 第六阶段：大模型与会话记忆配置
+
+# 复用已验证配置，不复制参数，避免两处不一致
+vad_config: config/vad.yaml     # VAD 结束静音 800ms 等仍在本文件独立配置
+tts_config: config/voice.yaml   # 音色/语速沿用已验收配置，不改动
+
+capture:
+  latency_msec: 20         # parec 采集缓冲（0 = 服务端默认，实测首包等约 2.3s）
+  chunk_ms: 100            # 每次读取/喂入的音频块
+  queue_chunks: 20         # 有界队列（约 2s），防止积压
+  source: ""               # 留空 = PulseAudio 默认麦克风
+
+# 第八阶段：结构化烹饪记忆（默认关闭；开启后走 CookingConversation）
+cooking:
+  # 第八阶段：启用结构化烹饪记忆（与文字测试同一套 CookingConversation）
+  enabled: true
+  # 语音链路用独立状态文件，不继承文字测试 cooking_chat.py 留下的会话
+  state_file: output/voice/voice_cooking_state.json

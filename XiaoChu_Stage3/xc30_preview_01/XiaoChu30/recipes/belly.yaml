@@ -1,0 +1,141 @@
+{
+  "title": "Red braised pork",
+  "aliases": [],
+  "terms": {
+    "五花肉": "pork belly",
+    "姜": "ginger",
+    "生抽": "light soy sauce",
+    "老抽": "dark soy sauce",
+    "料酒": "cooking wine",
+    "冰糖": "rock sugar",
+    "八角": "star anise",
+    "清水": "water",
+    "食用油": "cooking oil"
+  },
+  "formula": {
+    "dish_name": "红烧肉",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "五花肉",
+        "amount": 500.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "姜",
+        "amount": 12.0,
+        "unit": "g"
+      },
+      {
+        "name": "生抽",
+        "amount": 20.0,
+        "unit": "ml"
+      },
+      {
+        "name": "老抽",
+        "amount": 6.0,
+        "unit": "ml"
+      },
+      {
+        "name": "料酒",
+        "amount": 15.0,
+        "unit": "ml"
+      },
+      {
+        "name": "冰糖",
+        "amount": 15.0,
+        "unit": "g"
+      },
+      {
+        "name": "八角",
+        "amount": 1.0,
+        "unit": "g",
+        "scaling": "fixed"
+      },
+      {
+        "name": "清水",
+        "amount": 650.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 975.0
+      },
+      {
+        "name": "食用油",
+        "amount": 12.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 18.0
+      }
+    ],
+    "base_main_weight_g": 500.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "五花肉切块。",
+      "en": "Cube the pork belly.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "姜切片，称好调料。",
+      "en": "Slice ginger and portion out the seasonings.",
+      "actions": [
+        "切",
+        "调"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "先焯水。冷水下锅，加料酒，煮开撇沫，捞出沥干。",
+      "en": "Cover the meat with cold water, add cooking wine, bring to a boil, skim and drain.",
+      "actions": [
+        "焯"
+      ]
+    },
+    {
+      "zh": "热油煸炒至表面微黄。",
+      "en": "Brown the drained meat in oil.",
+      "actions": [
+        "炒",
+        "煸"
+      ]
+    },
+    {
+      "zh": "加入姜、八角、冰糖、生抽和老抽炒匀。",
+      "en": "Toss with ginger, star anise, rock sugar and both soy sauces.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加热水煮开，小火炖至熟透软嫩。",
+      "en": "Add hot water, bring to a boil and simmer until fully cooked and tender.",
+      "minutes": 45,
+      "actions": [
+        "炖",
+        "煮"
+      ]
+    },
+    {
+      "zh": "揭盖翻动，收汁至挂在食材表面。",
+      "en": "Uncover and turn the pieces until glazed.",
+      "actions": []
+    }
+  ],
+  "tips": [
+    {
+      "keywords": [
+        "焯水",
+        "blanch"
+      ],
+      "zh": "焯水有助去除浮沫，让汤汁更清爽。",
+      "en": "Blanching removes scum for a clearer broth."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Final export review, 2026-12-18, CPython 3.12.16.
+No hardware or real API calls were used.
+
+$ python -B -m unittest tests.audio.test_bottle_rounds tests.audio.test_seasoning_mode
+39 tests run: 30 completed without failure/error, 8 failures, 1 environment-blocked error.
+Failed tests:
+- test_bottle_rounds.Rounds.test_language_and_exit
+- test_bottle_rounds.Rounds.test_no_frames
+- test_bottle_rounds.Rounds.test_replace_during_adjustment
+- test_bottle_rounds.Rounds.test_second
+- test_bottle_rounds.Rounds.test_skip
+- test_bottle_rounds.Rounds.test_third
+- test_bottle_rounds.Rounds.test_three_misses
+- test_seasoning_mode.TestIntents.test_single_shot_questions_not_enter
+The bottle-round tests rely on older scan timing/recognition behavior, and the intent test expects a phrase that current code accepts as a mode-entry intent. These observations suggest test/behavior drift; they do not prove every failure is benign. No code change was made to force a pass.
+Environment-blocked: TestVisionStreamProtocol.test_open_poll_close: PermissionError when creating an AF_UNIX socket in the test sandbox; no protocol result.
+
+$ env -u DEEPSEEK_API_KEY python -B tests/audio/test_llm.py
+15 fake-transport checks: 12 passed, 3 failed:
+- config and system prompt expectation
+- history append/order expectation
+- 10-turn history limit expectation
+These are old test expectations against the final source; full root-cause analysis and hardware regression are not performed. Live API requests were not initiated.

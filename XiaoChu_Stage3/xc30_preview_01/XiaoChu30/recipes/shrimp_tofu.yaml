@@ -1,0 +1,96 @@
+{
+  "title": "Steamed tofu with shrimp",
+  "aliases": [
+    "豆腐蒸虾仁"
+  ],
+  "terms": {
+    "豆腐": "tofu",
+    "虾仁": "peeled shrimp",
+    "姜": "ginger",
+    "生抽": "light soy sauce",
+    "香油": "sesame oil",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "虾仁蒸豆腐",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "豆腐",
+        "amount": 300.0,
+        "unit": "g"
+      },
+      {
+        "name": "虾仁",
+        "amount": 150.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "姜",
+        "amount": 5.0,
+        "unit": "g"
+      },
+      {
+        "name": "生抽",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "香油",
+        "amount": 3.0,
+        "unit": "ml"
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "葱花",
+        "amount": 5.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 300.0
+  },
+  "prep": [
+    {
+      "zh": "豆腐切片，排进耐热盘。",
+      "en": "Slice the tofu onto a heatproof plate.",
+      "actions": [
+        "切"
+      ],
+      "targets": [
+        "豆腐"
+      ]
+    },
+    {
+      "zh": "虾仁去虾线，放在豆腐上，铺姜丝。",
+      "en": "Devein the shrimp, arrange on the tofu and top with shredded ginger.",
+      "actions": []
+    }
+  ],
+  "cook": [
+    {
+      "zh": "水开上锅蒸，直到虾仁完全熟透。",
+      "en": "Steam over boiling water until the shrimp are fully cooked.",
+      "actions": [
+        "蒸"
+      ],
+      "minutes": 8
+    },
+    {
+      "zh": "淋生抽和香油。",
+      "en": "Drizzle with soy sauce and sesame oil.",
+      "actions": []
+    },
+    {
+      "zh": "撒葱花。",
+      "en": "Garnish with scallions.",
+      "actions": [],
+      "requires": "葱花"
+    }
+  ],
+  "tips": []
+}

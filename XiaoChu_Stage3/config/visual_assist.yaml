@@ -1,0 +1,59 @@
+# ============================================================
+# visual_assist.yaml — 语音触发视觉识别集成配置（第二阶段）
+# 语音侧(.venv_voice)通过 Unix socket 调用视觉服务(.venv_vis)；
+# TTS 统一由语音侧 StreamSpeaker 播报；识别结果作为视觉事实
+# 传入 CookingConversation，不自动推进烹饪阶段。
+# ============================================================
+
+enabled: true
+language: zh            # zh | en（为双语切换预留）
+
+socket: runtime/vision.sock
+request_timeout_s: 25.0   # 含抓帧+OCR+匹配
+ping_timeout_s: 3.0
+max_rounds: 3
+adjust_wait_s: 3.0        # 每轮提示播报后的调整等待
+
+# 视觉意图触发词（简化版）：只认固定关键词，命中即触发一次新的识别
+intent:
+  zh:
+    strong:
+      - "帮我看看"
+    weak_pairs: []          # 不再使用组合词规则
+  en:
+    strong:
+      - "take a look"
+    weak_pairs: []
+
+# 三轮引导提示（与已验证的独立测试一致）
+prompts:
+  zh:
+    round1: "小厨没太看清，可以把瓶子稍微转一转吗？"
+    round2: "可以把标签正对着我，再稍微靠近一点吗？"
+    round3: "这个标签有点难认，你直接告诉我是什么调料吧！"
+  en:
+    round1: "I couldn't see that clearly. Could you turn the bottle a little?"
+    round2: "Could you face the label toward me and come a bit closer?"
+    round3: "This label is hard to read. Could you just tell me what it is?"
+
+# 视觉服务未启动时的提示
+service_down:
+  zh: "视觉模块好像没启动，你直接告诉我是什么调料吧！"
+  en: "The vision module seems to be off. Could you just tell me what it is?"
+
+# 视觉事实模板：以问句结尾，让 ingest 按查询处理；
+# 明确"仅识别、未加入"，禁止 LLM 推进烹饪阶段。
+fact_template:
+  zh: >-
+    [视觉识别事实，仅供参考] 我刚把你手里的调料瓶展示给摄像头，识别结果：
+    {name}（瓶身文字：{texts}；匹配置信度 {conf:.2f}）。
+    注意：这只是识别到瓶子上的标签，不代表我已经把任何调料加入锅中，
+    请不要推进烹饪阶段。请结合当前菜谱、烹饪阶段和当前步骤需要的调料，
+    回答我的问题：{question} 如果我拿错了请直接提醒我并解释区别。
+  en: >-
+    [Visual fact, for reference only] I just showed the condiment bottle to the camera.
+    Recognition: {name} (label text: {texts}; confidence {conf:.2f}).
+    Note: this only means the label was seen, nothing has been added to the dish,
+    do not advance the cooking stage. Considering the current recipe, stage and the
+    condiment needed for this step, answer my question: {question}
+    If I picked the wrong one, warn me and explain the difference.

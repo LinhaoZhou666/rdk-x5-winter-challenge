@@ -1,0 +1,104 @@
+{
+  "title": "Steamed egg custard",
+  "aliases": [
+    "鸡蛋羹",
+    "水蒸蛋",
+    "蒸鸡蛋"
+  ],
+  "terms": {
+    "鸡蛋": "eggs",
+    "温水": "warm water",
+    "盐": "salt",
+    "生抽": "light soy sauce",
+    "香油": "sesame oil",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "蒸水蛋",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "鸡蛋",
+        "amount": 100.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "温水",
+        "amount": 150.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 1.5
+      },
+      {
+        "name": "生抽",
+        "amount": 4.0,
+        "unit": "ml"
+      },
+      {
+        "name": "香油",
+        "amount": 2.0,
+        "unit": "ml"
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "葱花",
+        "amount": 3.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 100.0
+  },
+  "prep": [
+    {
+      "zh": "鸡蛋打散，加温水和盐搅匀。",
+      "en": "Beat the eggs with warm water and salt.",
+      "actions": []
+    },
+    {
+      "zh": "蛋液过筛倒入耐热碗，盖上小碟。",
+      "en": "Strain into a heatproof bowl and cover with a small plate.",
+      "actions": []
+    }
+  ],
+  "cook": [
+    {
+      "zh": "蒸锅水开后放入碗，中小火蒸至中心完全凝固。",
+      "en": "Place in a steaming pot and steam gently until fully set in the center.",
+      "actions": [
+        "蒸"
+      ],
+      "minutes": 10
+    },
+    {
+      "zh": "取出，淋生抽和香油。",
+      "en": "Remove and drizzle with light soy sauce and sesame oil.",
+      "actions": []
+    },
+    {
+      "zh": "撒葱花。",
+      "en": "Sprinkle with scallions.",
+      "actions": [],
+      "requires": "葱花"
+    }
+  ],
+  "tips": [
+    {
+      "keywords": [
+        "过筛",
+        "strain"
+      ],
+      "zh": "过筛能除去大气泡和没打散的蛋白，口感更细腻。",
+      "en": "Straining removes large bubbles and strands of egg white for a smoother texture."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "Scallion oil noodles",
+  "aliases": [
+    "葱油面"
+  ],
+  "terms": {
+    "面条": "dried noodles",
+    "小葱": "scallions",
+    "食用油": "cooking oil",
+    "生抽": "light soy sauce",
+    "老抽": "dark soy sauce",
+    "白糖": "sugar"
+  },
+  "formula": {
+    "dish_name": "葱油拌面",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "面条",
+        "amount": 200.0,
+        "unit": "g"
+      },
+      {
+        "name": "小葱",
+        "amount": 60.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 30.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 45.0
+      }
+    ],
+    "sauce": [
+      {
+        "name": "生抽",
+        "amount": 20.0,
+        "unit": "ml"
+      },
+      {
+        "name": "老抽",
+        "amount": 5.0,
+        "unit": "ml"
+      },
+      {
+        "name": "白糖",
+        "amount": 5.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 200.0
+  },
+  "prep": [
+    {
+      "zh": "小葱洗净擦干切段，葱白葱绿分开。",
+      "en": "Wash and dry scallions, cut into lengths and separate whites and greens.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "调匀酱汁。",
+      "en": "Mix the sauce.",
+      "actions": [
+        "调"
+      ],
+      "amounts": "sauce"
+    }
+  ],
+  "cook": [
+    {
+      "zh": "冷油放葱白，小火慢煎，再下葱绿，煎至金黄后关火。",
+      "en": "Start scallion whites in cold oil over low heat, add greens and turn off the heat when golden.",
+      "actions": [
+        "煎"
+      ]
+    },
+    {
+      "zh": "另锅烧水，按包装说明煮熟面条，捞出沥干。",
+      "en": "In another pot, boil the noodles according to the package and drain.",
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "用葱油和调好的酱汁把热面拌匀。",
+      "en": "Toss the hot noodles with the scallion oil and sauce.",
+      "actions": [
+        "调",
+        "拌"
+      ]
+    }
+  ],
+  "tips": []
+}

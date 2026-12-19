@@ -1,0 +1,127 @@
+{
+  "title": "Tomato beef stew",
+  "aliases": [
+    "西红柿炖牛腩"
+  ],
+  "terms": {
+    "牛腩": "beef brisket",
+    "番茄": "tomato",
+    "姜": "ginger",
+    "料酒": "cooking wine",
+    "食用油": "cooking oil",
+    "清水": "water",
+    "生抽": "light soy sauce",
+    "盐": "salt"
+  },
+  "formula": {
+    "dish_name": "番茄牛腩",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "牛腩",
+        "amount": 500.0,
+        "unit": "g"
+      },
+      {
+        "name": "番茄",
+        "amount": 450.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "姜",
+        "amount": 12.0,
+        "unit": "g"
+      },
+      {
+        "name": "料酒",
+        "amount": 15.0,
+        "unit": "ml"
+      },
+      {
+        "name": "食用油",
+        "amount": 18.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 27.0
+      },
+      {
+        "name": "清水",
+        "amount": 800.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 1200.0
+      },
+      {
+        "name": "生抽",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 3.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 4.5
+      }
+    ],
+    "base_main_weight_g": 500.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "牛腩切块。",
+      "en": "Cube the beef brisket.",
+      "targets": [
+        "牛腩"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "番茄切块，姜切片。",
+      "en": "Chop tomatoes and slice ginger.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "先焯水。冷水下锅，加料酒，煮开撇沫，捞出沥干。",
+      "en": "Cover the meat with cold water, add cooking wine, bring to a boil, skim and drain.",
+      "actions": [
+        "焯"
+      ]
+    },
+    {
+      "zh": "热油炒姜和番茄至出汁，加入牛腩和生抽。",
+      "en": "Fry ginger and tomatoes in oil until juicy. Add beef and soy sauce.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加热水煮沸，转小火炖至熟透软烂，加盐。",
+      "en": "Add hot water, boil and simmer until fully cooked and tender. Season with salt.",
+      "minutes": 60,
+      "actions": [
+        "炖",
+        "煮"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "keywords": [
+        "焯水",
+        "blanch"
+      ],
+      "zh": "焯水有助去除浮沫，让汤汁更清爽。",
+      "en": "Blanching removes scum for a clearer broth."
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "title": "Beef stew with potatoes",
+  "aliases": [
+    "土豆炖牛腩",
+    "牛腩炖土豆",
+    "牛肉炖土豆",
+    "beef and potato stew"
+  ],
+  "terms": {
+    "牛腩": "beef brisket",
+    "土豆": "potatoes",
+    "胡萝卜": "carrots",
+    "洋葱": "onion",
+    "食用油": "cooking oil",
+    "姜": "ginger",
+    "蒜": "garlic",
+    "生抽": "light soy sauce",
+    "老抽": "dark soy sauce",
+    "料酒": "cooking wine",
+    "冰糖": "rock sugar",
+    "盐": "salt",
+    "八角": "star anise",
+    "香叶": "bay leaf",
+    "清水": "water"
+  },
+  "formula": {
+    "dish_name": "土豆炖牛肉",
+    "recipe_version": "v1",
+    "base_servings": 3,
+    "base_main_weight_g": 500,
+    "source": "builtin_reference",
+    "verified": false,
+    "scaling_rules": "盐按 1 克步长取整并限制在 2-8 克；食用油限制在 15-50 毫升；炖煮清水限制在 400-1500 毫升；八角、香叶按锅量固定不缩放。",
+    "main": [
+      {
+        "name": "牛腩",
+        "amount": 500,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "土豆",
+        "amount": 300,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "胡萝卜",
+        "amount": 150,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "洋葱",
+        "amount": 100,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "marinade": [],
+    "sauce": [],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 25,
+        "unit": "ml",
+        "note": "",
+        "scaling": "capped",
+        "min_amount": 15,
+        "max_amount": 50,
+        "step": 0.0
+      },
+      {
+        "name": "姜",
+        "amount": 15,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "生抽",
+        "amount": 20,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "老抽",
+        "amount": 8,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "料酒",
+        "amount": 20,
+        "unit": "ml",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "冰糖",
+        "amount": 15,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "note": "少许",
+        "scaling": "step",
+        "min_amount": 2,
+        "max_amount": 8,
+        "step": 1
+      },
+      {
+        "name": "八角",
+        "amount": 1,
+        "unit": "g",
+        "note": "1颗",
+        "scaling": "fixed",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "香叶",
+        "amount": 1,
+        "unit": "g",
+        "note": "1片",
+        "scaling": "fixed",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "清水",
+        "amount": 1000,
+        "unit": "ml",
+        "note": "",
+        "scaling": "capped",
+        "min_amount": 400,
+        "max_amount": 1500,
+        "step": 0.0
+      }
+    ],
+    "optional_seasoning": []
+  },
+  "prep": [
+    {
+      "zh": "牛腩切成大小均匀的块。",
+      "en": "Cut the beef into even chunks.",
+      "targets": [
+        "牛腩"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "土豆去皮切滚刀块。",
+      "en": "Peel the potatoes and cut into chunks.",
+      "targets": [
+        "土豆"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "胡萝卜切块。",
+      "en": "Chop the carrots.",
+      "targets": [
+        "胡萝卜"
+      ],
+      "requires": "胡萝卜",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "备好其余配料，姜切片、蒜拍松。",
+      "en": "Prepare the remaining ingredients. Slice ginger and crush garlic.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "先焯水。冷水下锅，加料酒，煮开撇沫，捞出沥干。",
+      "en": "Cover the meat with cold water, add cooking wine, bring to a boil, skim and drain.",
+      "actions": [
+        "焯"
+      ]
+    },
+    {
+      "zh": "热油煸炒至表面微黄。",
+      "en": "Brown the drained meat in oil.",
+      "actions": [
+        "炒",
+        "煸"
+      ]
+    },
+    {
+      "zh": "炒香姜蒜和其余选用的香料，加入生抽、老抽、冰糖、八角和香叶。",
+      "en": "Fry ginger and garlic with optional aromatics. Add both soy sauces, rock sugar, star anise and bay leaf.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加热水煮开转小火，炖到牛腩接近软烂。",
+      "en": "Add hot water, bring to a boil and simmer until nearly tender.",
+      "minutes": 40,
+      "actions": [
+        "炖",
+        "煮"
+      ]
+    },
+    {
+      "zh": "放入土豆和选用的根茎配菜，炖至牛腩熟透软烂、蔬菜变软。",
+      "en": "Add potatoes and any prepared root vegetables. Simmer until tender and fully cooked.",
+      "minutes": 15,
+      "actions": [
+        "炖"
+      ]
+    },
+    {
+      "zh": "按口味加盐收汁。",
+      "en": "Season with salt and reduce the broth.",
+      "actions": []
+    }
+  ],
+  "tips": [
+    {
+      "keywords": [
+        "滚刀块",
+        "roll cut"
+      ],
+      "zh": "斜切一刀，转动食材再斜切，保持大小均匀。",
+      "en": "Cut diagonally, turn the ingredient and repeat for even chunks."
+    },
+    {
+      "keywords": [
+        "焯水",
+        "blanch"
+      ],
+      "zh": "焯水有助去除浮沫，让汤汁更清爽。",
+      "en": "Blanching removes scum for a clearer broth."
+    }
+  ]
+}

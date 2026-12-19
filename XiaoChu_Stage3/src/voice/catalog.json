@@ -1,0 +1,420 @@
+{
+  "soy_light": {
+    "zh": "生抽",
+    "en": "light soy sauce",
+    "use_zh": "调味提鲜",
+    "use_en": "seasoning stir-fries",
+    "aliases": [
+      "生抽",
+      "light soy sauce",
+      "生抽酱油",
+      "light soy",
+      "helle sojasauce",
+      "helle sojasosse",
+      "hell sojasauce"
+    ]
+  },
+  "soy_dark": {
+    "zh": "老抽",
+    "en": "dark soy sauce",
+    "use_zh": "给菜上色",
+    "use_en": "adding color to braised dishes",
+    "aliases": [
+      "老抽",
+      "dark soy sauce",
+      "老抽酱油",
+      "dark soy",
+      "dunkle sojasauce",
+      "dunkle sojasosse",
+      "dunkel sojasauce"
+    ]
+  },
+  "soy_sauce": {
+    "zh": "酱油",
+    "en": "soy sauce",
+    "use_zh": "调味，具体种类还没看清",
+    "use_en": "seasoning, though I cannot tell which kind",
+    "aliases": [
+      "酱油",
+      "soy sauce",
+      "醬油",
+      "酿造酱油",
+      "sojasauce",
+      "sojasosse"
+    ]
+  },
+  "cooking_wine": {
+    "zh": "料酒",
+    "en": "cooking wine",
+    "use_zh": "给肉类去腥",
+    "use_en": "marinating meat",
+    "aliases": [
+      "料酒",
+      "cooking wine",
+      "烹饪料酒",
+      "葱姜料酒",
+      "shaoxing wine",
+      "kochwein",
+      "烹調酒",
+      "烹调酒",
+      "调味料酒",
+      "绍兴料酒",
+      "花雕料酒",
+      "rice cooking wine",
+      "Chinese cooking wine",
+      "Shaoxing cooking wine",
+      "cooking rice wine",
+      "Reiskochwein",
+      "Reiswein zum Kochen",
+      "Kochreiswein"
+    ]
+  },
+  "sesame_oil": {
+    "zh": "芝麻油",
+    "en": "sesame oil",
+    "use_zh": "出锅前增香",
+    "use_en": "adding aroma just before serving",
+    "aliases": [
+      "芝麻油",
+      "sesame oil",
+      "香油",
+      "芝麻香油",
+      "小磨香油",
+      "sesamol",
+      "sesamoel",
+      "纯芝麻油",
+      "纯香油",
+      "黑芝麻油",
+      "白芝麻油",
+      "芝麻籽油",
+      "纯正芝麻油",
+      "純芝麻油",
+      "pure sesame oil",
+      "toasted sesame oil",
+      "roasted sesame oil",
+      "sesame seed oil",
+      "black sesame oil",
+      "sesamöl",
+      "sesamoil",
+      "sesame ol",
+      "geröstetes Sesamöl"
+    ]
+  },
+  "oyster_sauce": {
+    "zh": "蚝油",
+    "en": "oyster sauce",
+    "use_zh": "给炒菜提鲜",
+    "use_en": "adding savory flavor to stir-fries",
+    "aliases": [
+      "蚝油",
+      "oyster sauce",
+      "蠔油",
+      "austernsauce",
+      "austernsoße"
+    ]
+  },
+  "doubanjiang": {
+    "zh": "豆瓣酱",
+    "en": "fermented bean paste",
+    "use_zh": "炒出酱香",
+    "use_en": "adding rich flavor to stir-fries",
+    "aliases": [
+      "豆瓣酱",
+      "fermented bean paste",
+      "郫县豆瓣",
+      "郫县豆瓣酱",
+      "豆瓣醬",
+      "doubanjiang",
+      "chili bean paste"
+    ]
+  },
+  "soybean_paste": {
+    "zh": "黄豆酱",
+    "en": "soybean paste",
+    "use_zh": "蘸菜或炒菜",
+    "use_en": "dips and stir-fries",
+    "aliases": [
+      "黄豆酱",
+      "soybean paste",
+      "黃豆醬",
+      "soy bean paste",
+      "sojabohnenpaste"
+    ]
+  },
+  "sweet_bean_sauce": {
+    "zh": "甜面酱",
+    "en": "sweet bean sauce",
+    "use_zh": "做蘸酱",
+    "use_en": "dipping",
+    "aliases": [
+      "甜面酱",
+      "sweet bean sauce",
+      "甜麵醬",
+      "sweet flour sauce"
+    ]
+  },
+  "aromatic_vinegar": {
+    "zh": "香醋",
+    "en": "Chinese aromatic vinegar",
+    "use_zh": "拌凉菜或调蘸汁",
+    "use_en": "salad dressings and dipping sauces",
+    "aliases": [
+      "香醋",
+      "Chinese aromatic vinegar",
+      "镇江香醋",
+      "aromatic vinegar",
+      "chinkiang vinegar"
+    ]
+  },
+  "aged_vinegar": {
+    "zh": "陈醋",
+    "en": "aged vinegar",
+    "use_zh": "拌面或调蘸汁",
+    "use_en": "noodles and dipping sauces",
+    "aliases": [
+      "陈醋",
+      "aged vinegar",
+      "老陈醋",
+      "山西老陈醋",
+      "陳醋",
+      "mature vinegar"
+    ]
+  },
+  "rice_vinegar": {
+    "zh": "米醋",
+    "en": "rice vinegar",
+    "use_zh": "给凉菜增加酸味",
+    "use_en": "adding acidity to cold dishes",
+    "aliases": [
+      "米醋",
+      "rice vinegar",
+      "白米醋",
+      "reisessig"
+    ]
+  },
+  "white_vinegar": {
+    "zh": "白醋",
+    "en": "white vinegar",
+    "use_zh": "给菜肴增酸",
+    "use_en": "adding acidity without changing the color",
+    "aliases": [
+      "白醋",
+      "white vinegar",
+      "weisser essig"
+    ]
+  },
+  "dumpling_vinegar": {
+    "zh": "饺子醋",
+    "en": "dumpling vinegar",
+    "use_zh": "蘸饺子",
+    "use_en": "dipping dumplings",
+    "aliases": [
+      "饺子醋",
+      "dumpling vinegar",
+      "水饺醋",
+      "dumpling dipping vinegar"
+    ]
+  },
+  "vinegar": {
+    "zh": "食醋",
+    "en": "vinegar",
+    "use_zh": "增加酸味，具体种类还没看清",
+    "use_en": "adding acidity, though I cannot tell which kind",
+    "aliases": [
+      "食醋",
+      "vinegar",
+      "酿造食醋",
+      "醋",
+      "speiseessig"
+    ]
+  },
+  "sesame_paste": {
+    "zh": "芝麻酱",
+    "en": "sesame paste",
+    "use_zh": "拌面或调蘸汁",
+    "use_en": "noodles and dips",
+    "aliases": [
+      "芝麻酱",
+      "sesame paste",
+      "麻酱",
+      "tahini",
+      "sesammus",
+      "sesampaste"
+    ]
+  },
+  "peanut_butter": {
+    "zh": "花生酱",
+    "en": "peanut butter",
+    "use_zh": "做蘸汁或抹面包",
+    "use_en": "dips and toast",
+    "aliases": [
+      "花生酱",
+      "peanut butter",
+      "erdnussbutter"
+    ]
+  },
+  "peanut_oil": {
+    "zh": "花生油",
+    "en": "peanut oil",
+    "use_zh": "炒菜",
+    "use_en": "stir-frying",
+    "aliases": [
+      "花生油",
+      "peanut oil",
+      "erdnussol",
+      "erdnussoel"
+    ]
+  },
+  "chili_oil": {
+    "zh": "辣椒油",
+    "en": "chili oil",
+    "use_zh": "拌面增辣",
+    "use_en": "adding heat to noodles",
+    "aliases": [
+      "辣椒油",
+      "chili oil",
+      "红油",
+      "chilli oil",
+      "chiliol"
+    ]
+  },
+  "pepper_oil": {
+    "zh": "花椒油",
+    "en": "Sichuan pepper oil",
+    "use_zh": "拌凉菜增麻",
+    "use_en": "adding a tingling flavor to cold dishes",
+    "aliases": [
+      "花椒油",
+      "Sichuan pepper oil",
+      "sichuan peppercorn oil",
+      "szechuan pfefferol"
+    ]
+  },
+  "rapeseed_oil": {
+    "zh": "菜籽油",
+    "en": "rapeseed oil",
+    "use_zh": "炒菜",
+    "use_en": "stir-frying",
+    "aliases": [
+      "菜籽油",
+      "rapeseed oil",
+      "菜子油",
+      "rapsol",
+      "rapsoel",
+      "canola oil"
+    ]
+  },
+  "soybean_oil": {
+    "zh": "大豆油",
+    "en": "soybean oil",
+    "use_zh": "炒菜",
+    "use_en": "stir-frying",
+    "aliases": [
+      "大豆油",
+      "soybean oil",
+      "sojaol",
+      "sojaoel"
+    ]
+  },
+  "salt": {
+    "zh": "食盐",
+    "en": "table salt",
+    "use_zh": "给菜肴调味",
+    "use_en": "seasoning",
+    "aliases": [
+      "食盐",
+      "table salt",
+      "食用盐",
+      "海盐",
+      "speisesalz",
+      "tafelsalz",
+      "sea salt"
+    ]
+  },
+  "sugar": {
+    "zh": "白砂糖",
+    "en": "white sugar",
+    "use_zh": "调和酸味",
+    "use_en": "balancing acidity",
+    "aliases": [
+      "白砂糖",
+      "white sugar",
+      "白糖",
+      "zucker",
+      "granulated sugar"
+    ]
+  },
+  "rock_sugar": {
+    "zh": "冰糖",
+    "en": "rock sugar",
+    "use_zh": "给红烧菜调味",
+    "use_en": "braising",
+    "aliases": [
+      "冰糖",
+      "rock sugar",
+      "kandiszucker"
+    ]
+  },
+  "honey": {
+    "zh": "蜂蜜",
+    "en": "honey",
+    "use_zh": "调制酱汁",
+    "use_en": "sweetening sauces",
+    "aliases": [
+      "蜂蜜",
+      "honey",
+      "honig"
+    ]
+  },
+  "chicken_powder": {
+    "zh": "鸡精",
+    "en": "chicken bouillon powder",
+    "use_zh": "给汤提鲜",
+    "use_en": "seasoning soups",
+    "aliases": [
+      "鸡精",
+      "chicken bouillon powder",
+      "鸡粉",
+      "chicken powder",
+      "huhnerbruhe"
+    ]
+  },
+  "msg": {
+    "zh": "味精",
+    "en": "monosodium glutamate",
+    "use_zh": "增加鲜味",
+    "use_en": "adding umami",
+    "aliases": [
+      "味精",
+      "monosodium glutamate",
+      "mononatriumglutamat",
+      "msg"
+    ]
+  },
+  "chili_sauce": {
+    "zh": "辣椒酱",
+    "en": "chili sauce",
+    "use_zh": "给蘸料增辣",
+    "use_en": "adding heat to dips",
+    "aliases": [
+      "辣椒酱",
+      "chili sauce",
+      "辣酱",
+      "chilli sauce",
+      "chilisauce"
+    ]
+  },
+  "ketchup": {
+    "zh": "番茄酱",
+    "en": "tomato ketchup",
+    "use_zh": "做酸甜酱汁",
+    "use_en": "sweet and sour sauces",
+    "aliases": [
+      "番茄酱",
+      "tomato ketchup",
+      "西红柿酱",
+      "ketchup",
+      "tomatenketchup"
+    ]
+  }
+}

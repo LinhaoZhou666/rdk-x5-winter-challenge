@@ -1,0 +1,137 @@
+{
+  "title": "Scrambled eggs with tomatoes",
+  "aliases": [
+    "番茄炒蛋",
+    "番茄炒鸡蛋",
+    "西红柿炒蛋",
+    "tomato and eggs",
+    "tomato egg"
+  ],
+  "terms": {
+    "鸡蛋": "eggs",
+    "西红柿": "tomatoes",
+    "食用油": "cooking oil",
+    "盐": "salt",
+    "白糖": "sugar",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "西红柿炒鸡蛋",
+    "recipe_version": "v1",
+    "base_servings": 2,
+    "base_main_weight_g": 220,
+    "source": "builtin_reference",
+    "verified": false,
+    "scaling_rules": "盐按 1 克步长取整并限制在 1-4 克；食用油限制在 10-40 毫升；糖按主料重量线性换算。",
+    "main": [
+      {
+        "name": "鸡蛋",
+        "amount": 220,
+        "unit": "g",
+        "note": "约4个",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      },
+      {
+        "name": "西红柿",
+        "amount": 300,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "marinade": [],
+    "sauce": [],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 25,
+        "unit": "ml",
+        "note": "",
+        "scaling": "capped",
+        "min_amount": 10,
+        "max_amount": 40,
+        "step": 0.0
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "note": "少许",
+        "scaling": "step",
+        "min_amount": 1,
+        "max_amount": 4,
+        "step": 1
+      },
+      {
+        "name": "白糖",
+        "amount": 5,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ],
+    "optional_seasoning": [
+      {
+        "name": "葱花",
+        "amount": 8,
+        "unit": "g",
+        "note": "",
+        "scaling": "linear",
+        "min_amount": 0.0,
+        "max_amount": 0.0,
+        "step": 0.0
+      }
+    ]
+  },
+  "prep": [
+    {
+      "zh": "西红柿切块。",
+      "en": "Cut the tomatoes into wedges.",
+      "targets": [
+        "西红柿"
+      ],
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "鸡蛋打散。",
+      "en": "Beat the eggs.",
+      "targets": [
+        "鸡蛋"
+      ],
+      "actions": []
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油炒蛋至凝固，盛出。",
+      "en": "Scramble the eggs until set and set aside.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "炒西红柿至出汁，加盐和糖。",
+      "en": "Cook the tomatoes until juicy and season with salt and sugar.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "鸡蛋回锅，翻匀至完全熟透，可加备好的配料。",
+      "en": "Return the eggs and cook through. Finish with any prepared garnish.",
+      "actions": []
+    }
+  ],
+  "tips": []
+}

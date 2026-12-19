@@ -1,0 +1,100 @@
+{
+  "title": "Smashed cucumber salad",
+  "aliases": [
+    "凉拌黄瓜"
+  ],
+  "terms": {
+    "黄瓜": "cucumber",
+    "蒜": "garlic",
+    "香醋": "aromatic vinegar",
+    "生抽": "light soy sauce",
+    "白糖": "sugar",
+    "香油": "sesame oil",
+    "辣椒油": "chili oil"
+  },
+  "formula": {
+    "dish_name": "拍黄瓜",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "黄瓜",
+        "amount": 350.0,
+        "unit": "g"
+      },
+      {
+        "name": "蒜",
+        "amount": 10.0,
+        "unit": "g"
+      }
+    ],
+    "sauce": [
+      {
+        "name": "香醋",
+        "amount": 15.0,
+        "unit": "ml"
+      },
+      {
+        "name": "生抽",
+        "amount": 10.0,
+        "unit": "ml"
+      },
+      {
+        "name": "白糖",
+        "amount": 3.0,
+        "unit": "g"
+      },
+      {
+        "name": "香油",
+        "amount": 3.0,
+        "unit": "ml"
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "辣椒油",
+        "amount": 4.0,
+        "unit": "ml"
+      }
+    ],
+    "base_main_weight_g": 350.0
+  },
+  "prep": [
+    {
+      "zh": "黄瓜洗净拍裂切段，蒜切末。",
+      "en": "Wash, smash and chop the cucumbers. Mince the garlic.",
+      "actions": [
+        "切"
+      ]
+    },
+    {
+      "zh": "调匀凉拌汁。",
+      "en": "Whisk the dressing.",
+      "actions": [
+        "调",
+        "拌"
+      ],
+      "amounts": "sauce"
+    }
+  ],
+  "cook": [
+    {
+      "zh": "加入辣椒油拌匀。",
+      "en": "Stir chili oil into the dressing.",
+      "actions": [
+        "拌"
+      ],
+      "requires": "辣椒油"
+    },
+    {
+      "zh": "把蒜末和调味汁拌入黄瓜，现拌现吃。",
+      "en": "Toss the cucumber with garlic and dressing and serve promptly.",
+      "actions": [
+        "调",
+        "拌"
+      ]
+    }
+  ],
+  "tips": []
+}

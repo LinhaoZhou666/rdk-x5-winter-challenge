@@ -1,0 +1,27 @@
+# vad.yaml — VAD 语音活动检测 + 自动连续识别配置
+# 方案：sherpa-onnx Silero VAD，纯 CPU；复用 .venv_voice 与 SenseVoice ASR。
+# 四个核心参数独立可调（对应需求：最短语音/结束静音/句首预留/单次最长）。
+
+vad:
+  engine: silero
+  model: models/vad/silero_vad.onnx
+  sample_rate: 16000
+  threshold: 0.5                 # 语音判定阈值（0~1）
+  min_speech_duration_ms: 250    # 最短有效语音
+  min_silence_duration_ms: 800   # 结束静音（判定一句话结束）
+  pre_roll_ms: 400               # 语音开始前预留音频
+  max_speech_duration_s: 20      # 单次最长语音（超出强制切分）
+  window_size: 512               # Silero 帧长（16k 下 32ms）
+  num_threads: 1
+  buffer_seconds: 60             # VAD 内部缓冲（流式滚动窗口）
+  debug: false
+
+audio:
+  output_dir: output/vad         # 有效语音片段输出目录（不保存长录音）
+  record_latency_msec: 20        # parec 采集缓冲（实测：0=首包等约2.3s）
+  record_source: ""              # 留空 = PulseAudio 默认麦克风
+
+stream:
+  # 实时监听参数（本阶段不运行，等确认后启用）
+  chunk_windows: 4               # 每次读 4 个 VAD 帧（约 128ms）
+  asr_queue_size: 8              # 待识别片段队列长度（采集/推理解耦）

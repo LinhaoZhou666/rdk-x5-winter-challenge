@@ -1,0 +1,23 @@
+# asr.yaml — 中文离线 ASR 配置
+# 方案：sherpa-onnx SenseVoice-Small INT8，纯 CPU
+# 输入统一 16kHz 单声道；use_itn 关闭、无规则后处理，输出保留模型原始识别结果。
+
+asr:
+  engine: sherpa-onnx-sensevoice
+  # 模型与词表路径（相对项目根目录）
+  model: models/asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/model.int8.onnx
+  tokens: models/asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tokens.txt
+  language: "auto"        # auto = 中英（及 ja/ko/yue）自动检测，双语切换必需
+  use_itn: false          # 逆向文本正则化：关闭（数字保持原始识别形式）
+  decoding_method: greedy_search
+  num_threads: 3
+  debug: false
+
+audio:
+  target_sample_rate: 16000   # ASR 输入统一 16kHz 单声道
+  output_dir: output/asr      # 录音 WAV 保存目录（真人测试用）
+  player: paplay              # 播放后端（与 TTS 模块一致，仅备用）
+  sink: ""                    # 留空 = 系统默认输出
+  record_seconds: 5           # 默认录音时长（秒）
+  record_source: ""           # 留空 = PulseAudio 默认麦克风源
+  record_latency_msec: 20     # parec 采集缓冲；0 = 服务端默认(实测 2s)

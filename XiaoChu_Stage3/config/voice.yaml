@@ -1,0 +1,57 @@
+# voice.yaml — 中文离线 TTS 配置
+# 方案 A：sherpa-onnx 纯 CPU（Matcha-icefall-zh-baker + Vocos 声码器）
+# 本文件只影响语音模块，不涉及视觉模块与系统全局音频配置。
+
+tts:
+  engine: sherpa-onnx-matcha        # 引擎标识
+  # 模型与资源路径（相对项目根目录）
+  acoustic_model: models/tts/matcha-icefall-zh-baker/model-steps-3.onnx
+  vocoder: models/tts/vocos-22khz-univ.onnx
+  lexicon: models/tts/matcha-icefall-zh-baker/lexicon.txt
+  tokens: models/tts/matcha-icefall-zh-baker/tokens.txt
+  dict_dir: models/tts/matcha-icefall-zh-baker/dict   # jieba 分词词典
+  # 文本归一化规则（电话/日期/数字读法）
+  rule_fsts: >-
+    models/tts/matcha-icefall-zh-baker/phone.fst,
+    models/tts/matcha-icefall-zh-baker/date.fst,
+    models/tts/matcha-icefall-zh-baker/number.fst
+  num_threads: 6                    # 压测选定：RTF 0.445/首句1.12s 最优，温度增量仅+0.6C（详见 tests/audio/tts_thread_bench.json）
+  debug: false
+  sid: 0                            # 说话人 id（单说话人模型固定 0）
+  speed: 1.15                       # 语速：1.15 = 原速+15%（改回 1.0 即恢复）
+
+# 英文 TTS：sherpa-onnx Matcha-icefall en_US ljspeech + espeak-ng 音素化
+# （仅在英文模式下首次合成时加载，中文模式不占内存）
+tts_en:
+  engine: sherpa-onnx-matcha
+  acoustic_model: models/tts/matcha-icefall-en_US-ljspeech/model-steps-3.onnx
+  vocoder: models/tts/vocos-22khz-univ.onnx
+  tokens: models/tts/matcha-icefall-en_US-ljspeech/tokens.txt
+  data_dir: models/tts/matcha-icefall-en_US-ljspeech/espeak-ng-data
+  lexicon: models/tts/matcha-icefall-en_US-ljspeech/lexicon.txt  # 官方 lexicon-en-us.txt（CMUDict）
+  dict_dir: ""
+  rule_fsts: ""
+  num_threads: 4
+  debug: false
+  sid: 0
+  speed: 1.0  # English speech rate
+
+audio:
+  player: paplay                    # PulseAudio CLI 播放器
+  sink: ""                          # 留空 = 系统默认输出；可填 sink 名锁定设备
+  gap_seconds: 2.0                  # 连续播放时每段之间间隔（秒）
+  output_dir: output/tts            # 生成的 WAV 保存目录
+  # 采样率不做配置：保留模型原生输出采样率，由引擎运行时读取
+
+# 第七阶段：流式合成与播放（StreamSpeaker）
+stream:
+  max_pending_sentences: 6          # 分句队列上限（满则阻塞上游 LLM 读取，天然反压）
+  max_pending_audio: 4              # 音频队列上限（防无限积压）
+  playback_backend: pacat           # pacat=原始流（一轮一条音频连接）| paplay=逐句文件
+  cache_dir: output/tts/cache       # 常用语缓存目录
+  warm_cache_on_init: true          # 启动时预合成常用语
+  cache_phrases:                    # 常用短句缓存（命中则零合成延迟）
+    - "好的。"
+    - "明白了。"
+    - "请稍等一下。"
+    - "我们现在开始准备食材。"

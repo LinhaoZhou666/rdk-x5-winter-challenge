@@ -1,0 +1,79 @@
+{
+  "title": "Garlic broccoli",
+  "aliases": [],
+  "terms": {
+    "西兰花": "broccoli",
+    "蒜": "garlic",
+    "食用油": "cooking oil",
+    "盐": "salt",
+    "清水": "water"
+  },
+  "formula": {
+    "dish_name": "蒜蓉西兰花",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "西兰花",
+        "amount": 350.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 18.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 22.5
+      },
+      {
+        "name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 3.0
+      },
+      {
+        "name": "清水",
+        "amount": 40.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 60.0
+      }
+    ],
+    "base_main_weight_g": 350.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "西兰花掰小朵洗净，蒜切末。",
+      "en": "Wash the florets and mince garlic.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "热油小火炒香蒜末。",
+      "en": "Gently fry garlic in oil.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加西兰花翻炒，加水焖至熟，加盐。",
+      "en": "Toss in broccoli, add water and cover until cooked. Season with salt.",
+      "actions": [
+        "炒"
+      ]
+    }
+  ],
+  "tips": []
+}

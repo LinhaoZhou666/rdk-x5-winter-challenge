@@ -1,0 +1,86 @@
+{
+  "title": "Dry fried green beans",
+  "aliases": [],
+  "terms": {
+    "四季豆": "green beans",
+    "蒜": "garlic",
+    "食用油": "cooking oil",
+    "干辣椒": "dried chili",
+    "生抽": "light soy sauce",
+    "盐": "salt"
+  },
+  "formula": {
+    "dish_name": "干煸四季豆",
+    "base_servings": 2,
+    "main": [
+      {
+        "name": "四季豆",
+        "amount": 350.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "蒜",
+        "amount": 12.0,
+        "unit": "g"
+      },
+      {
+        "name": "食用油",
+        "amount": 25.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 37.5
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3.0,
+        "unit": "g",
+        "scaling": "fixed"
+      },
+      {
+        "name": "生抽",
+        "amount": 12.0,
+        "unit": "ml"
+      },
+      {
+        "name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 1.5
+      }
+    ],
+    "base_main_weight_g": 350.0,
+    "source": "builtin_reference",
+    "verified": false
+  },
+  "prep": [
+    {
+      "zh": "四季豆摘去两端和老筋，洗净切段。",
+      "en": "Trim, string, wash and cut the beans.",
+      "actions": [
+        "切"
+      ]
+    }
+  ],
+  "cook": [
+    {
+      "zh": "先用沸水把四季豆彻底煮熟，捞出沥干。",
+      "en": "Boil the beans thoroughly until fully cooked, then drain.",
+      "actions": [
+        "煮"
+      ]
+    },
+    {
+      "zh": "热油煸至表皮起皱，加蒜和干辣椒炒香，用生抽和盐调味。",
+      "en": "Pan fry in oil until blistered. Fry with garlic and chilies and season with soy sauce and salt.",
+      "actions": [
+        "调",
+        "炒",
+        "煸"
+      ]
+    }
+  ],
+  "tips": []
+}

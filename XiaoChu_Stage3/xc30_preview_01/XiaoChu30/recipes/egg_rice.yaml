@@ -1,0 +1,99 @@
+{
+  "title": "Egg fried rice",
+  "aliases": [
+    "鸡蛋炒饭"
+  ],
+  "terms": {
+    "米饭": "cooked rice",
+    "鸡蛋": "eggs",
+    "食用油": "cooking oil",
+    "盐": "salt",
+    "豌豆": "peas",
+    "葱花": "chopped scallions"
+  },
+  "formula": {
+    "dish_name": "蛋炒饭",
+    "base_servings": 2,
+    "source": "builtin_reference",
+    "verified": false,
+    "main": [
+      {
+        "name": "米饭",
+        "amount": 400.0,
+        "unit": "g"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 100.0,
+        "unit": "g"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "scaling": "capped",
+        "max_amount": 30.0
+      },
+      {
+        "name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "scaling": "capped",
+        "max_amount": 3.0
+      }
+    ],
+    "optional_ingredient": [
+      {
+        "name": "豌豆",
+        "amount": 50.0,
+        "unit": "g"
+      },
+      {
+        "name": "葱花",
+        "amount": 6.0,
+        "unit": "g"
+      }
+    ],
+    "base_main_weight_g": 400.0
+  },
+  "prep": [
+    {
+      "zh": "把米饭拨散，鸡蛋打匀。",
+      "en": "Separate the cooked rice grains and beat the eggs.",
+      "actions": []
+    }
+  ],
+  "cook": [
+    {
+      "zh": "豌豆煮熟沥干。",
+      "en": "Boil the peas until cooked and drain.",
+      "actions": [
+        "煮"
+      ],
+      "requires": "豌豆"
+    },
+    {
+      "zh": "热油炒蛋至凝固，铲成小块。",
+      "en": "Scramble the eggs in oil until set and break into pieces.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "加入米饭和备好的配料，翻炒至整体热透，加盐。",
+      "en": "Add rice and prepared extras, fry until steaming hot throughout and season with salt.",
+      "actions": [
+        "炒"
+      ]
+    },
+    {
+      "zh": "撒葱花。",
+      "en": "Add chopped scallions.",
+      "actions": [],
+      "requires": "葱花"
+    }
+  ],
+  "tips": []
+}
