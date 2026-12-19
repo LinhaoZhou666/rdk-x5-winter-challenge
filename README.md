@@ -1,3 +1,25 @@
+# XiaoChu — Bilingual Chinese Cooking Assistant
+
+**Robotics Dream Keeper Challenge — Winter 2026 | Linhao Zhou**
+
+XiaoChu is an AI-powered cooking assistant based on the RDK X5, featuring bilingual voice interaction, 30 built-in Chinese recipes, AI recipe consultation, and BPU-accelerated seasoning recognition.
+
+## Stage 3 — Final Project
+
+- [Source Code and Project Documentation](XiaoChu_Stage3/)
+- [Quick Start Guide](XiaoChu_Stage3/docs/quick_start.md)
+- [Technical Report](XiaoChu_Stage3/docs/technical_report.md)
+- [Benchmark Report](XiaoChu_Stage3/docs/benchmark_report.md)
+- [Development Process](XiaoChu_Stage3/docs/development_process.md)
+
+## Stage 2 — Project Design
+
+- [Project Proposal](Stage2-Proposal-EN.md)
+- [System Architecture](Stage2-Architecture.md)
+- [Engineering Plan](Stage2-Engineering-Plan.md)
+
+---
+
 # Stage 1 — My first live detection on the RDK X5
 
 ### 1. Getting the board running
