@@ -20,7 +20,7 @@ XiaoChu is an AI-powered cooking assistant based on the RDK X5, featuring biling
 
 ---
 
-# Stage 1 — My first live detection on the RDK X5
+## Stage 1 — My first live detection on the RDK X5
 
 ### 1. Getting the board running
 
